@@ -1,0 +1,3 @@
+[submodule "fabric-bin/fabric-samples"]
+	path = fabric-bin/fabric-samples
+	url = https://github.com/hyperledger/fabric-samples.git
